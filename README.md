@@ -183,6 +183,7 @@
 - [hgrsd/duplik](https://codeberg.org/hgrsd/duplik) - Zig-based CLI to detect duplicate files. No-AI.
 - [ensky0/tildaz](https://github.com/ensky0/tildaz) - Native Quake-style drop-down terminal for Linux, macOS, and Windows, written in Zig on libghostty-vt. AI-assisted.
 - [aikoschurmann/zog](https://github.com/aikoschurmann/zog) - Fast JSONL search engine with a SQL-like query language for filtering, field extraction and aggregation. A SIMD prefilter skips lines that cannot match and a validating parser decides the rest exactly. AI-assisted.
+- [CLAP Compiler](https://github.com/BRATAN-CORP/clap) - Command-line frontend for C/C++ that provisions a pinned, checksum-verified Zig toolchain and supports CMake and Ninja.
 
 ### Linker
 
