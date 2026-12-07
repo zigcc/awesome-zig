@@ -21,7 +21,6 @@
   - [Documentation and Testing](#documentation-and-testing)
   - [Package and Version Manager](#package-and-version-manager)
   - [Utility](#utility)
-  - [Scheduler](#scheduler)
   - [Linker](#linker)
   - [Performance Benchmark](#performance-benchmark)
 - [Language Essentials](#language-essentials)
