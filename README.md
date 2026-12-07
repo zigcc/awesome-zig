@@ -21,6 +21,7 @@
   - [Documentation and Testing](#documentation-and-testing)
   - [Package and Version Manager](#package-and-version-manager)
   - [Utility](#utility)
+  - [Scheduler](#scheduler)
   - [Linker](#linker)
   - [Performance Benchmark](#performance-benchmark)
 - [Language Essentials](#language-essentials)
@@ -189,7 +190,7 @@
 
 ### Scheduler
 
-- [im-ng/cronz](https://github.com/im-ng/cronz) - Crontab notation scheduler to repeat one or more zig functions with zero allocation. It supports second's level configuration. AI-assisted.
+- [im-ng/cronz](https://github.com/im-ng/cronz) - Crontab notation scheduler to repeat one or more Zig functions with zero allocation. It supports second's level configuration. AI-assisted.
 
 ### Linker
 
