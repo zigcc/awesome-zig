@@ -187,6 +187,10 @@
 - [BRATAN-CORP/clap](https://github.com/BRATAN-CORP/clap) - Command-line frontend for C/C++ that provisions a pinned, checksum-verified Zig toolchain and supports CMake and Ninja. AI-assisted.
 - [im-ng/zf](https://github.com/im-ng/zf) - Neofetch-inspired system info CLI application featuring a modular design for easy tool integration. AI-assisted.
 
+### Scheduler
+
+- [im-ng/cronz](https://github.com/im-ng/cronz) - Crontab notation scheduler to repeat one or more zig functions with zero allocation. It supports second's level configuration. AI-assisted.
+
 ### Linker
 
 - [kubkon/bold](https://github.com/kubkon/bold) - A drop-in replacement for Apple’s system linker `ld`.
