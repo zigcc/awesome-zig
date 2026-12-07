@@ -638,6 +638,7 @@
 - [h0rv/openai.zig](https://github.com/h0rv/openai.zig) - Generated SDK for the OpenAI API. AI-assisted.
 - [h0rv/anthropic.zig](https://github.com/h0rv/anthropic.zig) - Generated SDK for the Anthropic API. AI-assisted.
 - [h0rv/openresponses.zig](https://github.com/h0rv/openresponses.zig) - Generated SDK for the Open Responses API specification. AI-assisted.
+- [efesozen/codebale](https://github.com/efesozen/codebale) - Pack a codebase into one prompt-ready file for LLMs, following nested `.gitignore` rules, redacting API keys and fitting a calibrated token budget. Single binary, no dependencies. AI-generated.
 
 ### Machine Learning
 
