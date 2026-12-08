@@ -856,4 +856,4 @@ Existing C/C++ projects that have replaced their original build systems with Zig
 
 The [Zig Progress Protocol](https://andrewkelley.me/post/zig-new-cli-progress-bar-explained.html#the-zig-progress-protocol-specification) lets a worker send progress updates to a supervisor through a pipe. Updates describe tasks and subtasks with completed and total item counts. The protocol has potential for wide adoption across languages and ecosystems, but remains little used outside Zig tooling. Use it in your projects to help make it a de facto standard for command-line progress reporting.
 
-- [zpg](https://github.com/asciimoth/zpg) - CLI supervisor that runs commands and displays their progress tree in the terminal.
+- [zpg](https://github.com/asciimoth/zpg) - CLI supervisor that runs commands and displays their progress tree in the terminal. AI-assisted.
