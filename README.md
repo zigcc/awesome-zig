@@ -66,6 +66,7 @@
 - [Interoperability](#interoperability)
   - [FFI Bindings](#ffi-bindings)
   - [Build with Zig](#build-with-zig)
+  - [Zig Progress Protocol](#zig-progress-protocol)
 
 <!-- tocstop -->
 
@@ -639,6 +640,7 @@
 - [h0rv/openai.zig](https://github.com/h0rv/openai.zig) - Generated SDK for the OpenAI API. AI-assisted.
 - [h0rv/anthropic.zig](https://github.com/h0rv/anthropic.zig) - Generated SDK for the Anthropic API. AI-assisted.
 - [h0rv/openresponses.zig](https://github.com/h0rv/openresponses.zig) - Generated SDK for the Open Responses API specification. AI-assisted.
+- [efesozen/codebale](https://github.com/efesozen/codebale) - Pack a codebase into one prompt-ready file for LLMs, following nested `.gitignore` rules, redacting well-known API key formats and fitting a calibrated token budget. Single binary, no dependencies. AI-generated.
 
 ### Machine Learning
 
@@ -858,3 +860,9 @@ Existing C/C++ projects that have replaced their original build systems with Zig
 - [benchmark](https://github.com/kassane/benchmark) - A microbenchmark support library. First posted on [Ziggit](https://ziggit.dev/t/is-there-a-list-of-projects-that-has-been-zigged/1785).
 - [boring_tls](https://github.com/Thomvanoorschot/boring_tls) - Google's BoringTLS client and server. Adds TLS to any (including non standard library) TCP/HTTP traffic.
 - [libui-ng](https://github.com/happystraw/libui-ng) - Library libui-ng (a portable GUI library for C) with the build system replaced by Zig.
+
+### Zig Progress Protocol
+
+The [Zig Progress Protocol](https://andrewkelley.me/post/zig-new-cli-progress-bar-explained.html#the-zig-progress-protocol-specification) lets a worker send progress updates to a supervisor through a pipe. Updates describe tasks and subtasks with completed and total item counts. The protocol has potential for wide adoption across languages and ecosystems, but remains little used outside Zig tooling. Use it in your projects to help make it a de facto standard for command-line progress reporting.
+
+- [zpg](https://github.com/asciimoth/zpg) - CLI supervisor that runs commands and displays their progress tree in the terminal. AI-assisted.
