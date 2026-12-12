@@ -494,6 +494,7 @@
 - [ip2location/ip2location-zig](https://github.com/ip2location/ip2location-zig) - Reader for IP2Location BIN databases, with IPv4 and IPv6 country, region, city, ISP and ASN lookups. AI-assisted.
 - [ip2location/ip2proxy-zig](https://github.com/ip2location/ip2proxy-zig) - Reader for IP2Proxy BIN databases that identifies VPN, proxy, Tor and data center addresses. AI-assisted.
 - [ip2location/ip2location-io-zig](https://github.com/ip2location/ip2location-io-zig) - Client for the IP2Location.io IP geolocation API, supporting keyless and API key access. AI-assisted.
+- [incidere/sieveguard](https://github.com/incidere/sieveguard) - Zero-bloat Telegram anti-spam guard (pure-Zig distorted PNG captcha, CAS banlist, Channel_Bot killer) and extortion-free public group search with Lean 4 verified invariants. AI-assisted.
 
 ### Browser
 
