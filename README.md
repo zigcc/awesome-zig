@@ -588,7 +588,7 @@
 - [lispking/kvdb](https://github.com/lispking/kvdb) - A lightweight, high-performance embedded key-value database written in Zig.
 - [pedronaugusto/chronicle](https://github.com/pedronaugusto/chronicle) - An append-only event log for Zig, where a journal is a directory of segment files holding one JSON object per line. AI-assisted.
 - [antflydb/antfly](https://github.com/antflydb/antfly) - A search-and-inference database written in Zig, with full-text, vector and graph indexes over the same table. AI-assisted.
-- [im-ng/cassandra.zig](https://github.com/im-ng/cassandra.zig) - A minimal Cassandra (CQL) client module written in zig. AI-assisted.
+- [im-ng/cassandra.zig](https://github.com/im-ng/cassandra.zig) - A minimal Cassandra (CQL) client module written in Zig. AI-assisted.
 - [im-ng/mongodb.zig](https://github.com/im-ng/mongodb.zig) - A minimal and native MongoDB driver for Zig. AI-assisted.
 - [im-ng/mysql.zig](https://github.com/im-ng/mysql.zig) - A minimal and native MySQL driver for Zig. AI-assisted.
 
