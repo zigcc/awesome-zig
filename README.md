@@ -526,6 +526,7 @@
 - [brmassa/liquidz](https://gitlab.com/brmassa/liquidz) - A [Liquid template language](https://shopify.github.io/liquid/) implementation in Zig.
 - [h0rv/zchema](https://github.com/h0rv/zchema) - Typed JSON APIs with validation and OpenAPI 3.1 generation, built on std.http.Server. AI-assisted.
 - [deatil/zig-vin](https://github.com/deatil/zig-vin) - A template render library like jinja2 for zig. AI-assisted.
+- [zoda](https://github.com/kamalogudah/zoda) - A small Zig web toolkit inspired by Roda. AI-assisted.
 
 ### Web3 Framework
 
