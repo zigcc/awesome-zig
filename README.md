@@ -495,6 +495,7 @@
 - [ip2location/ip2location-zig](https://github.com/ip2location/ip2location-zig) - Reader for IP2Location BIN databases, with IPv4 and IPv6 country, region, city, ISP and ASN lookups. AI-assisted.
 - [ip2location/ip2proxy-zig](https://github.com/ip2location/ip2proxy-zig) - Reader for IP2Proxy BIN databases that identifies VPN, proxy, Tor and data center addresses. AI-assisted.
 - [ip2location/ip2location-io-zig](https://github.com/ip2location/ip2location-io-zig) - Client for the IP2Location.io IP geolocation API, supporting keyless and API key access. AI-assisted.
+- [Autotouch-AI/autotouch-zig](https://github.com/Autotouch-AI/autotouch-zig) - Zero-dependency client SDK for the Autotouch AI B2B sales engagement REST API. AI-assisted.
 
 ### Browser
 
