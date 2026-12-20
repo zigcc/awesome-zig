@@ -593,6 +593,7 @@
 - [im-ng/cassandra.zig](https://github.com/im-ng/cassandra.zig) - A minimal Cassandra (CQL) client module written in Zig. AI-assisted.
 - [im-ng/mongodb.zig](https://github.com/im-ng/mongodb.zig) - A minimal and native MongoDB driver for Zig. AI-assisted.
 - [im-ng/mysql.zig](https://github.com/im-ng/mysql.zig) - A minimal and native MySQL driver for Zig. AI-assisted.
+- [companyjupiter/zig-orm](https://github.com/companyjupiter/zig-orm) - ORM with compile-time SQL generation and typed query results for SQLite, PostgreSQL, MySQL and MariaDB. AI-generated.
 
 ### Linear Algebra
 
