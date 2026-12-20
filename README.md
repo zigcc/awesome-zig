@@ -318,6 +318,7 @@
 - [JacobCrabill/zigdown](https://github.com/JacobCrabill/zigdown) - A Markdown toolset, not CommonMark-compliant by design, that renders to the terminal, HTML and Neovim, formats files and runs in-terminal slide shows. AI-assisted.
 - [guanchzhou/zig-pkl](https://github.com/guanchzhou/zig-pkl) - Bindings for Apple Pkl over the Message Passing API, with typed evaluation, custom and external readers, and a Pkl-to-Zig code generator. AI-assisted.
 - [h0rv/jsonschema.zig](https://github.com/h0rv/jsonschema.zig) - JSON Schema Draft 2020-12 validation and schema generation from Zig types. AI-assisted.
+- [kristoff-it/ziggy](https://github.com/kristoff-it/ziggy) - Data serialization language for expressing clear API messages and config files, with schema validation and conversion to/from JSON, YAML and TOML.
 
 ### Date, Time and Timezones
 
