@@ -492,7 +492,7 @@
 - [guanchzhou/zig-klient](https://github.com/guanchzhou/zig-klient) - Kubernetes client library for Zig. AI-assisted.
 - [zig-nostr/deed](https://github.com/zig-nostr/deed) - Fastest and smallest nostr command line, built for AI agents and humans. AI-assisted.
 - [guanchzhou/zig-telegram](https://github.com/guanchzhou/zig-telegram) - Telegram Bot API 10.3 client, pure-Zig MTProto 2.0 core, and TDLib bridge for Zig 0.17. AI-assisted.
-- [ANODs/blackwall](https://github.com/ANODs/blackwall) - VPN client for macOS, Windows, Linux and Android with its own TCP/IP stack, TLS 1.3, REALITY, VLESS, Trojan, VMess and Shadowsocks, and a route per application. AI-generated.
+- [ANODs/blackwall](https://github.com/ANODs/blackwall) - A small, fast VPN client that routes every application its own way. AI-generated.
 - [ip2location/ip2location-zig](https://github.com/ip2location/ip2location-zig) - Reader for IP2Location BIN databases, with IPv4 and IPv6 country, region, city, ISP and ASN lookups. AI-assisted.
 - [ip2location/ip2proxy-zig](https://github.com/ip2location/ip2proxy-zig) - Reader for IP2Proxy BIN databases that identifies VPN, proxy, Tor and data center addresses. AI-assisted.
 - [ip2location/ip2location-io-zig](https://github.com/ip2location/ip2location-io-zig) - Client for the IP2Location.io IP geolocation API, supporting keyless and API key access. AI-assisted.
@@ -505,6 +505,7 @@
 
 - [zigzap/zap](https://github.com/zigzap/zap) - Blazingly fast web backends in Zig.
 - [karlseguin/websocket.zig](https://github.com/karlseguin/websocket.zig) - A WebSocket implementation for Zig.
+- [jiacai2050/lighting](https://github.com/jiacai2050/lighting) - A High-Performance, Lightweight Web Framework for Zig. AI-assisted.
 - [nikneym/ws](https://github.com/nikneym/ws) - WebSocket library for Zig ⚡.
 - [weebsocket](https://codeberg.org/lipfang/weebsocket) - WebSocket client for Zig, with minimal allocation and a `std.http`-like API.
 - [kivikakk/htmlentities.zig](https://github.com/kivikakk/htmlentities.zig) - HTML entity data for Zig.
