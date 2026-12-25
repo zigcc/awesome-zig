@@ -453,6 +453,7 @@
 
 - [zbpf](https://github.com/tw4452852/zbpf) - Writing eBPF in Zig.
 - [oci-spec-zig](https://github.com/navidys/oci-spec-zig) - OCI (Open Container Initiative) runtime, image and distribution spec in Zig.
+- [thorcon](https://github.com/navidys/thorcon) - A linux container runtime written in Zig. AI-assisted.
 
 ## Network & Web
 
