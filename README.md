@@ -612,6 +612,7 @@
 ### Scientific Computation
 
 - [attron/astroz](https://github.com/ATTron/astroz) - Spacecraft and Astronomical Toolkit.
+- [instabids/home-calculators-zig](https://github.com/instabids/home-calculators-zig) - Zero-dependency pure-Zig library of 36 residential sizing calculators and Open Home Quote Standard (OHQS) v1 offline validators. AI-generated.
 
 ### Machine Learning Framework
 
