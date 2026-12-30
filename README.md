@@ -448,6 +448,7 @@
 - [emekoi/c8](https://github.com/emekoi/c8) - Chip 8 emulator in Zig.
 - [ringtailsoftware/zig-minirv32](https://github.com/ringtailsoftware/zig-minirv32) - Zig RISC-V emulator with Linux and baremetal examples.
 - [omdxp/chip8](https://github.com/omdxp/chip8) - Chip8 Emulator in Zig.
+- [Alireza-Sobhdoost/Tishtrya](https://github.com/Alireza-Sobhdoost/Tishtrya) - Virtual FPGA board that runs synthesized VHDL with a screen, buttons and switches, accelerated with Vulkan or CUDA. [tishtrya.org](https://tishtrya.org). AI-assisted.
 
 ### Kernel and Containers
 
