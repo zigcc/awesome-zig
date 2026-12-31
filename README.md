@@ -799,6 +799,7 @@
 - [hexops/mach-sysaudio](https://github.com/hexops/mach-sysaudio) - Cross-platform low-level audio IO in Zig.
 - [Hejsil/zig-midi](https://github.com/Hejsil/zig-midi) - Zig-midi.
 - [7czl/zvgm](https://codeberg.org/7czl/zvgm) - Sega Mega Drive/Genesis sound-chip emulator and VGM player written in Zig, with a browser player and reusable library. AI-assisted.
+- [kantiai/kanti-tts-zig](https://github.com/kantiai/kanti-tts-zig) - Offline English text to speech with the engine and the voice compiled in. AI-generated.
 
 ### Image and Video Processing
 
