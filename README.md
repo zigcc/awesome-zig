@@ -189,6 +189,7 @@
 - [im-ng/zf](https://github.com/im-ng/zf) - Neofetch-inspired system info CLI application featuring a modular design for easy tool integration. AI-assisted.
 - [im-ng/cronz](https://github.com/im-ng/cronz) - Crontab notation scheduler to repeat one or more Zig functions with pre-allocation. It supports second's level configuration. AI-assisted.
 - [im-ng/failsafe.zig](https://github.com/im-ng/failsafe.zig) - Resilience patterns for Zig function executions to make them failsafe as possible, configure directly or through json. AI-assisted.
+- [im-ng/zync](https://github.com/im-ng/zync) - A lightweight remote desktop server in Zig works on both Linux and macOS and lets you preview your desktop in a browser without any thin client. AI-assisted.
 
 ### Linker
 
