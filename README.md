@@ -746,6 +746,7 @@
 - [guanchzhou/c3s](https://github.com/guanchzhou/c3s) - Kubernetes terminal interface written in Zig. AI-assisted.
 - [zig-nostr/plaza](https://github.com/zig-nostr/plaza) - A Nostr client for macOS and Linux on the Native SDK: a hand-written feed view drawn by the toolkit, no WebView, rendered from an in-process LMDB store. AI-assisted.
 - [JonathanRiche/verde](https://github.com/JonathanRiche/verde) - Native multi-agent coding desktop workspace. Use with Claude Code, Codex, Cursor, Grok and OpenCode. AI-generated.
+- [getvelvet/velvet](https://github.com/getvelvet/velvet) - Self-hosted 4K HDR home cinema with a Zig + Clay + GLES 3.0 TV UI (also built to wasm32 for LG webOS) and a Rust server. [getvelvet.tv](https://getvelvet.tv). AI-assisted.
 
 ### Game Development
 
